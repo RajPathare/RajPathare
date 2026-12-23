@@ -13,7 +13,7 @@
 
 - 👨🏻‍💻 I love working on different web projects.
 - 🤖 Currently exploring AI and its real-world use cases.
-- 💼 Software Engineer (DevOps) at IDFC FIRST Bank.
+- 💼 Senior Software Engineer (DevOps) at IDFC FIRST Bank.
 - 📫 You can mail me here - rajgpathare@gmail.com.
 - 👀 If you wanna know more about me, check my personal website - [rajpathare.com](https://rajpathare.com/about/)
 
